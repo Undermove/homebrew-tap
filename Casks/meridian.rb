@@ -1,6 +1,6 @@
 cask "meridian" do
-  version "1.14.0"
-  sha256 "ed761b9e6a2bd29718f074e460f1af56981cc2180c804d4e174352f571e50602"
+  version "1.15.0"
+  sha256 "a9827b7ddca65daa5d322228868088e89b20d452033c6232dff400a13ac3445c"
 
   url "https://github.com/Undermove/meridian-browser/releases/download/v#{version}/Meridian-#{version}-mac-arm64.dmg"
   name "Meridian"
